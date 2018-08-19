@@ -1,5 +1,4 @@
 ## Defining Events
-The following is taken from the [example file](/looplab/eventhorizon/blob/master/examples/guestlist/domain/events.go)
 
 You can define all of your events in a single file called `events.go`. Begin by defining all of the events as a const:
 ```
@@ -31,3 +30,5 @@ func init() {
 	})
 }
 ```
+
+Taken from the [example file](/looplab/eventhorizon/blob/master/examples/guestlist/domain/events.go)
