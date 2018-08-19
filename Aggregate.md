@@ -1,7 +1,4 @@
-
 ## Define The Aggregate
-
-This is taken from the [example](/looplab/eventhorizon/blob/master/examples/guestlist/domain/aggregate.go)
 
 ### Aggregate name
 Every aggregate requires an AggregateType which is basically the aggregate name
@@ -77,3 +74,5 @@ func (a *InvitationAggregate) ApplyEvent(ctx context.Context, event eh.Event) er
 }
 ```
 
+
+Taken from the [example](/looplab/eventhorizon/blob/master/examples/guestlist/domain/aggregate.go)
