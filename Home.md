@@ -1,6 +1,8 @@
 Welcome to the eventhorizon wiki (still under construction)!
 
 
-[Aggregate](/looplab/eventhorizon/wiki/Aggregate)
+[Commands](/looplab/eventhorizon/wiki/Commands)
 
 [Events](/looplab/eventhorizon/wiki/Events)
+
+[Aggregate](/looplab/eventhorizon/wiki/Aggregate)
