@@ -2,8 +2,8 @@
 
 The event bus will delegate published events to a handler. There is currently only a local event bus which can be imported as follows:
 
-```
-import(
+```go
+import (
 	...
 	eventbus "github.com/looplab/eventhorizon/eventbus/local"
 )
@@ -28,7 +28,7 @@ There are various event handlers available already:
 Add a handler to the event bus by specifying a [Matcher](/looplab/eventhorizon/blob/master/matcher.go)
 
 
-```
+```go
 eventBus.AddHandler(eh.MatchAnyEventOf(
 		InviteCreatedEvent,
 		InviteAcceptedEvent,
